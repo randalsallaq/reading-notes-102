@@ -9,7 +9,7 @@ ex: ## Positivity
 3. if you want it **more smaller** you can add ######
 ex: ###### Positivity
 
-***NOTE***: with spaces >rand
+***NOTE***: with spaces
 
 
 * text styling
@@ -26,3 +26,4 @@ ex: ###### Positivity
  
  2. to refer to the auther, add > before the name.
  > benjamin franklin
+ > rand
